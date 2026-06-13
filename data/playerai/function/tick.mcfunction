@@ -1,0 +1,1 @@
+execute as @e[type=minecraft:mannequin,tag=playerAI] at @s run tp @s @n[type=zombified_piglin,tag=playerAI]
